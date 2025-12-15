@@ -1,0 +1,38 @@
+.env
+.learn_nltk/
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.whl
+
+# Tests
+.pytest_cache/
+.coverage
+
+# Editors and IDEs
+.idea/  # Pycharm
+.vscode/  # VS Code
+*.swp   # vim
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Miscellaneous
+logs/
+*.log
+tmp/

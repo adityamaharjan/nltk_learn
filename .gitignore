@@ -1,5 +1,5 @@
 .env
-.learn_nltk/
+.learn_nltk
 
 # Python bytecode
 *.pyc
